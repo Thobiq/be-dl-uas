@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+tensorflow
+numpy
+pandas
+paho-mqtt==1.6.1
+scikit-learn
+joblib
